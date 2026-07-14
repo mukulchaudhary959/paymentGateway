@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/payment_gateway}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+server:
+  port: ${PORT:8080}
+gateway:
+  api-key: ${GATEWAY_API_KEY:dev-api-key-change-me}
+  merchant-id: ${GATEWAY_MERCHANT_ID:00000000-0000-0000-0000-000000000001}

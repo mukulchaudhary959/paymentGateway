@@ -1,0 +1,9 @@
+target/
+.idea/
+.vscode/
+*.iml
+.env
+*.log
+data/
+.maven.zip
+.maven-tools/
